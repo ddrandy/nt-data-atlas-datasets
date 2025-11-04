@@ -1,0 +1,10 @@
+- id: crime_monthly
+  title: NT Police Crime Statistics (Monthly)
+  source: https://police.nt.gov.au/   # TODO: replace with exact stats page
+  license: OGL? (verify)
+  update_cadence: monthly
+  schema:
+    - { name: month, type: date }
+    - { name: lga, type: string }
+    - { name: category, type: string }
+    - { name: count, type: integer }
